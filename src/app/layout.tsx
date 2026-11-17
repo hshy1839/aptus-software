@@ -54,10 +54,10 @@ export const metadata: Metadata = {
       "APTUS는 웹사이트, 모바일 앱, 웹사이트 앱 패키징을 정교한 디지털 시스템으로 구현합니다.",
     images: [
       {
-        url: "/og.png", // public/og.png 준비 추천(1200x630)
-        width: 1200,
-        height: 630,
-        alt: "Aptus Software Solutions",
+        url: "/og.png",
+        width: 1728,
+        height: 900,
+        alt: "APTUS digital product studio signature mark",
       },
     ],
     locale: "ko_KR",
@@ -82,7 +82,6 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: "/favicon.ico",
-    apple: "/apple-touch-icon.png",
   },
 };
 
